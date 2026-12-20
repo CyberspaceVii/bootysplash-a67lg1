@@ -38,4 +38,4 @@ from the `logo` and `fbootlogo` partitions. So the installer backs up the origin
 
 ---
 
-CyberspaceVII · https://www.cyberspace7.org
+[cyberspace7.org](https://cyberspace7.org)
